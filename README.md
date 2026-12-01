@@ -4,14 +4,14 @@
 
 **Personal portfolio and résumé of Maffi Bhall, AI Engineer (Machine Learning and LLM Agents) and founder of A&N Web Services**
 
+<img src="docs/demo.gif" alt="Portfolio: hero with 3D avatar, About, What I do and career timeline" width="880">
+
 [![Live site](https://img.shields.io/badge/Live%20site-maffi--devi.github.io-7c3aed?style=for-the-badge)](https://maffi-devi.github.io/)
 [![Résumé](https://img.shields.io/badge/Résumé-PDF-0f172a?style=for-the-badge)](https://maffi-devi.github.io/assets/Maffi_Bhall_Resume.pdf)
 [![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)](#structure)
 [![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)](#structure)
 [![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](#structure)
 [![Three.js](https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=threedotjs&logoColor=white)](#structure)
-
-<img src="docs/demo.gif" alt="Portfolio: hero with 3D avatar, About, What I do and career timeline" width="760">
 
 </div>
 
