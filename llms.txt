@@ -21,12 +21,12 @@
 
 ## Projects
 - KrishiMitra — NIELIT A-Level AI project: crop recommendation (7 classifiers compared, 99.5% test accuracy), leaf disease detection over 19 classes (MobileNetV2 transfer learning, 91.1%), Hindi/English farming chatbot; models run in the browser with TensorFlow.js: https://nitubhall-krishimitra.static.hf.space (results: https://github.com/Maffi-Devi/KrishiMitra-AI-Farming-Assistant)
-- AI Blogging Agent for A&N Web Services — publishes one researched post a day since October 2026; each post must pass a rule validator and an independent AI fact-check review before it goes live (Claude Code, Node.js, SerpApi, Blogger API, GitHub Actions): https://anwebservices.blogspot.com/
+- AI Blogging Agent for A&N Web Services — publishes one researched post a day since October 2026; each post must pass a rule validator and an independent AI fact-check review before it goes live; 49 posts, 778 statements checked, 135 fixed or removed (Claude Code, Node.js, SerpApi, Blogger API, GitHub Actions): https://anwebservices.blogspot.com/
 - DigitalKawach — AI scam protection app: https://digitalkawach.com
 - Sun Rise Sr. Sec. School, Kaithal — official website of a CBSE school (client project): https://sunriseschoolkaithal.in
 - Zed-King Institute of Fire & Safety — currently building the website and handling all SEO: https://zedkingfire.com
 - Autonomous multi-agent SEO engine (built for Zed-King Institute of Fire & Safety and A&N Web Services) — Groq LLaMA 3.3, SerpApi, Pexels, Blogger API, GitHub Actions; 6 articles/day.
-- EduTrack — Flask student performance analyzer with AI tutor: https://maffi.pythonanywhere.com
+- EduTrack — Flask student performance analyzer with AI tutor: https://maffi.pythonanywhere.com (browser demo: https://maffi-devi.github.io/EduTrack/)
 
 ## Links
 - Portfolio: https://maffi-devi.github.io/
